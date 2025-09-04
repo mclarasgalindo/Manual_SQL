@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual SQL</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header>
+        Manual SQL
+        
+      
+      </header>
+    
+      <nav>
+        <a href="#ComandosDDL">Comandos DDL</a>
+        <a href="#ComandosDML">Comandos DML</a>
+        <a href="#CláusulasdeFiltro">Cláusulas de Filtro</a>
+        <a href="#ConsultaeRelacionamento">Consulta e Relacionamento</a>
+      </nav>
+    
+      <section id="ComandosDDL">
+        <h2>Comandos DDL</h2>
+        <div class="card">
+          <h3>DDL (Data Definition Language).</h3>
+            <p>DDL é usada para definir ou modificar a estrutura do banco de dados, como criação de tabelas, bancos, colunas etc. Ela não lida com os dados em si, apenas com a estrutura</p>
+          
+        </div>
+        
+        <div class="card">
+          
+          <div>
+            <h3>CREATE DATABASE </h3>
+            <p>Cria um novo banco de dados.</p>
+          </div>
+        </div>
+        
+        
+        <div class="card">
+          
+            <div>
+              <h3>USE </h3>
+              <p>Seleciona qual banco de dados será utilizado.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          
+            <div>
+              <h3>CREATE TABLE </h3>
+              <p> Cria uma nova tabela.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          
+            <div>
+              <h3>ALTER TABLE  </h3>
+              <p>Altera a estrutura de uma tabela existente.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          
+            <div>
+              <h3>DROP COLUMN   </h3>
+              <p>Remove uma coluna de uma tabela (usado com ALTER TABLE).</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          
+            <div>
+              <h3>DESCRIBE ou DESC   </h3>
+              <p>Exibe a estrutura da tabela (colunas, tipos de dados etc.)</p>
+            </div>
+          </div>
+        </div>
+        </section>
+
+          
+        <section id="ComandosDML">
+        
+          <h2>Comandos DML</h2>
+        <p>DML é usada para manipular os dados que estão dentro das tabelas, ou seja, inserir, atualizar ou remover informações.</p>
+        <ul>
+          <div class="card">
+            <li><strong>INSERT INTO</strong>– Insere novos registros em uma tabela</li>
+          </div>
+          
+          <div class="card">
+            
+          <li><strong>UPDATE</strong>– Atualiza valores de registros existentes</li>
+          </div>
+                
+          <div class="card">
+            <li><strong>DELETE FROM</strong>– Remove registros de uma tabela</li>
+          </div>
+          
+        </ul>
+        
+      </section>
+    
+      <section id="CláusulasdeFiltro">
+        
+        <h2>Cláusulas de Filtro</h2>
+        <p>As cláusulas de filtro são usadas para limitar ou condicionar os dados retornados em uma consulta, atualização ou exclusão.</p>
+        <div class="card">
+            <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExYjNjcm80cDN6MTl0ZTFzZnFtdG12cHF4NnlqZTFjaW03YXdrcDBnaSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/VekcnHOwOI5So/giphy.gif" alt="cat" class="img-left">
+        <ul>
+          <li><strong>WHERE</strong> – Define uma condição para filtrar os registros</li>
+          <li><strong>AND, OR, NOT </strong> – Combinam ou negam condições.</li>
+          <li><strong>LIKE </strong> – Filtra registros com base em um padrão (ex: nomes que começam com 'J')</li>
+          
+        </ul>
+      </div>
+      </section>
+    
+      <section id="ConsultaeRelacionamento">
+        
+        <h2>Consulta e Relacionamento</h2>
+        <p>Essas consultas são usadas para ligar informações de duas ou mais tabelas com base em relacionamentos entre elas (chaves primárias e estrangeiras).</p>
+        <div class="card">
+            <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExeTJyMjdrY2E3OTdtMW1zNHZwcTAzZXV5NDR0amw2a3kxbXhnajd5aCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/13HBDT4QSTpveU/giphy.gif" alt="cat" class="img-left">
+       <li><strong>SELECT</strong>– Retorna dados de uma ou mais tabelas</li>
+       <li><strong>JOIN </strong>– Combina dados de tabelas relacionadas</li>
+      </div>
+      </section>
+    
+      <footer>
+        @2025 ManualSQL | Termos de responsabilidade
+        
+      </footer>
+    </body>
+    </html>
+</body>
+</html>
